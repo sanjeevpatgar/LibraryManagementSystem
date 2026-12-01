@@ -1,0 +1,10 @@
+{
+  "description": "Manage library books, members, and lending in one place, helping librarians organize collections and track checkouts efficiently.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
